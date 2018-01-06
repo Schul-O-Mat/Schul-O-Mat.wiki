@@ -12,4 +12,5 @@
 6. `php artisan key:generate` ausführen
 7. `composer dump-autoload` ausführen
 8. `php artisan migrate --seed` ausführen
-9. Den Server mit `php artisan serve` auf Port 8000 starten.
+9. Optional: In der .env die `MAIL_*` Einstellungen ändern.
+10. Den Server mit `php artisan serve` auf Port 8000 starten.
