@@ -1,4 +1,4 @@
-# Schul-O-Mat Wiki - Installation
+# Installation 
 1. Webserver mit MySQL installieren
     * Windows: z.B [XAMPP](https://www.apachefriends.org/)
     * Linux: Apache2 mit MySQL z.B über APT
