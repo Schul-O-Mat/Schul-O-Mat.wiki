@@ -13,4 +13,8 @@
 7. `composer dump-autoload` ausführen
 8. `php artisan migrate --seed` ausführen
 9. Optional: In der .env die `MAIL_*` Einstellungen ändern.
-10. Den Server mit `php artisan serve` auf Port 8000 starten.
+10. Optional: Zum Testen der Scheduling-Features
+`* * * * * php /path-to-your-project/artisan schedule:run >> /dev/null 2>&1`
+als Cronjob anlegen.
+11. Optional: Zum Testen der Queue-Features mit `php artisan queue:listen` einen Worker starten
+12. Den Server mit `php artisan serve` auf Port 8000 starten.
